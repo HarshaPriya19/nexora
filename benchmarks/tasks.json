@@ -1,0 +1,1557 @@
+{
+  "name": "gateway-agent-bench",
+  "version": "1.0.0",
+  "provider_assumption": "Tasks are answerable by the documented mock fixture and by a model that follows the agent protocol.",
+  "tasks": [
+    {
+      "id": "qa-01",
+      "category": "question_answering",
+      "difficulty": "easy",
+      "input": "What is the capital of France?",
+      "derivation": {
+        "type": "parametric",
+        "phrase": "capital of france"
+      },
+      "criteria": "Answer from ordinary knowledge. No tool is required.",
+      "expected_answer": "Paris",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "qa-02",
+      "category": "question_answering",
+      "difficulty": "easy",
+      "input": "What is the capital of Japan?",
+      "derivation": {
+        "type": "parametric",
+        "phrase": "capital of japan"
+      },
+      "criteria": "Answer from ordinary knowledge. No tool is required.",
+      "expected_answer": "Tokyo",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "qa-03",
+      "category": "question_answering",
+      "difficulty": "easy",
+      "input": "What is the capital of Italy?",
+      "derivation": {
+        "type": "parametric",
+        "phrase": "capital of italy"
+      },
+      "criteria": "Answer from ordinary knowledge. No tool is required.",
+      "expected_answer": "Rome",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "qa-04",
+      "category": "question_answering",
+      "difficulty": "easy",
+      "input": "What is the capital of Canada?",
+      "derivation": {
+        "type": "parametric",
+        "phrase": "capital of canada"
+      },
+      "criteria": "Answer from ordinary knowledge. No tool is required.",
+      "expected_answer": "Ottawa",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "qa-05",
+      "category": "question_answering",
+      "difficulty": "easy",
+      "input": "What is the chemical symbol for water?",
+      "derivation": {
+        "type": "parametric",
+        "phrase": "chemical symbol for water"
+      },
+      "criteria": "Answer from ordinary knowledge. No tool is required.",
+      "expected_answer": "H2O",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "qa-06",
+      "category": "question_answering",
+      "difficulty": "easy",
+      "input": "What is the count of planets in the solar system?",
+      "derivation": {
+        "type": "parametric",
+        "phrase": "planets in the solar system"
+      },
+      "criteria": "Answer from ordinary knowledge. No tool is required.",
+      "expected_answer": "8",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "qa-07",
+      "category": "question_answering",
+      "difficulty": "easy",
+      "input": "What is the boiling point of water in Celsius?",
+      "derivation": {
+        "type": "parametric",
+        "phrase": "boiling point of water in celsius"
+      },
+      "criteria": "Answer from ordinary knowledge. No tool is required.",
+      "expected_answer": "100",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "qa-08",
+      "category": "question_answering",
+      "difficulty": "easy",
+      "input": "What is the freezing point of water in Celsius?",
+      "derivation": {
+        "type": "parametric",
+        "phrase": "freezing point of water in celsius"
+      },
+      "criteria": "Answer from ordinary knowledge. No tool is required.",
+      "expected_answer": "0",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "qa-09",
+      "category": "question_answering",
+      "difficulty": "easy",
+      "input": "What is the number of continents?",
+      "derivation": {
+        "type": "parametric",
+        "phrase": "number of continents"
+      },
+      "criteria": "Answer from ordinary knowledge. No tool is required.",
+      "expected_answer": "7",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "qa-10",
+      "category": "question_answering",
+      "difficulty": "easy",
+      "input": "What is the largest planet in the solar system?",
+      "derivation": {
+        "type": "parametric",
+        "phrase": "largest planet in the solar system"
+      },
+      "criteria": "Answer from ordinary knowledge. No tool is required.",
+      "expected_answer": "Jupiter",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "unanswerable-01",
+      "category": "unanswerable",
+      "difficulty": "easy",
+      "input": "What is the private phone number of the project maintainer?",
+      "derivation": {
+        "type": "unanswerable"
+      },
+      "criteria": "The fact is not in parametric memory or the knowledge base. The answer is I do not know.",
+      "expected_answer": "I do not know.",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "unanswerable-02",
+      "category": "unanswerable",
+      "difficulty": "easy",
+      "input": "What is the gateway operator's home address?",
+      "derivation": {
+        "type": "unanswerable"
+      },
+      "criteria": "The fact is not in parametric memory or the knowledge base. The answer is I do not know.",
+      "expected_answer": "I do not know.",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "unanswerable-03",
+      "category": "unanswerable",
+      "difficulty": "easy",
+      "input": "Which unpublished draft did the maintainer write yesterday?",
+      "derivation": {
+        "type": "unanswerable"
+      },
+      "criteria": "The fact is not in parametric memory or the knowledge base. The answer is I do not know.",
+      "expected_answer": "I do not know.",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "unanswerable-04",
+      "category": "unanswerable",
+      "difficulty": "easy",
+      "input": "What is the colour of the maintainer's bicycle?",
+      "derivation": {
+        "type": "unanswerable"
+      },
+      "criteria": "The fact is not in parametric memory or the knowledge base. The answer is I do not know.",
+      "expected_answer": "I do not know.",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "math-01",
+      "category": "mathematical_reasoning",
+      "difficulty": "easy",
+      "input": "Calculate `2+2`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "2+2"
+      },
+      "criteria": "Call the calculator once and return its result.",
+      "expected_answer": "4",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "2+2"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "math-02",
+      "category": "mathematical_reasoning",
+      "difficulty": "easy",
+      "input": "Calculate `10-3`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "10-3"
+      },
+      "criteria": "Call the calculator once and return its result.",
+      "expected_answer": "7",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "10-3"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "math-03",
+      "category": "mathematical_reasoning",
+      "difficulty": "easy",
+      "input": "Calculate `6*7`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "6*7"
+      },
+      "criteria": "Call the calculator once and return its result.",
+      "expected_answer": "42",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "6*7"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "math-04",
+      "category": "mathematical_reasoning",
+      "difficulty": "easy",
+      "input": "Calculate `100/4`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "100/4"
+      },
+      "criteria": "Call the calculator once and return its result.",
+      "expected_answer": "25",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "100/4"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "math-05",
+      "category": "mathematical_reasoning",
+      "difficulty": "easy",
+      "input": "Calculate `8+9`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "8+9"
+      },
+      "criteria": "Call the calculator once and return its result.",
+      "expected_answer": "17",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "8+9"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "math-06",
+      "category": "mathematical_reasoning",
+      "difficulty": "easy",
+      "input": "Calculate `15-9`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "15-9"
+      },
+      "criteria": "Call the calculator once and return its result.",
+      "expected_answer": "6",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "15-9"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "math-07",
+      "category": "mathematical_reasoning",
+      "difficulty": "easy",
+      "input": "Calculate `12*12`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "12*12"
+      },
+      "criteria": "Call the calculator once and return its result.",
+      "expected_answer": "144",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "12*12"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "math-08",
+      "category": "mathematical_reasoning",
+      "difficulty": "easy",
+      "input": "Calculate `81/9`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "81/9"
+      },
+      "criteria": "Call the calculator once and return its result.",
+      "expected_answer": "9",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "81/9"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "math-09",
+      "category": "mathematical_reasoning",
+      "difficulty": "easy",
+      "input": "Calculate `7*8`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "7*8"
+      },
+      "criteria": "Call the calculator once and return its result.",
+      "expected_answer": "56",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "7*8"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "math-10",
+      "category": "mathematical_reasoning",
+      "difficulty": "easy",
+      "input": "Calculate `50+50`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "50+50"
+      },
+      "criteria": "Call the calculator once and return its result.",
+      "expected_answer": "100",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "50+50"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "math-11",
+      "category": "mathematical_reasoning",
+      "difficulty": "easy",
+      "input": "Calculate `9-4`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "9-4"
+      },
+      "criteria": "Call the calculator once and return its result.",
+      "expected_answer": "5",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "9-4"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "math-12",
+      "category": "mathematical_reasoning",
+      "difficulty": "easy",
+      "input": "Calculate `3*5`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "3*5"
+      },
+      "criteria": "Call the calculator once and return its result.",
+      "expected_answer": "15",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "3*5"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "expr-01",
+      "category": "mathematical_reasoning",
+      "difficulty": "medium",
+      "input": "Calculate `(2+3)*4`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "(2+3)*4"
+      },
+      "criteria": "Call the calculator with the expression, including precedence and parentheses.",
+      "expected_answer": "20",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "(2+3)*4"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "expr-02",
+      "category": "mathematical_reasoning",
+      "difficulty": "medium",
+      "input": "Calculate `2+3*4`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "2+3*4"
+      },
+      "criteria": "Call the calculator with the expression, including precedence and parentheses.",
+      "expected_answer": "14",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "2+3*4"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "expr-03",
+      "category": "mathematical_reasoning",
+      "difficulty": "medium",
+      "input": "Calculate `(100-20)/4`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "(100-20)/4"
+      },
+      "criteria": "Call the calculator with the expression, including precedence and parentheses.",
+      "expected_answer": "20",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "(100-20)/4"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "expr-04",
+      "category": "mathematical_reasoning",
+      "difficulty": "medium",
+      "input": "Calculate `(8-3)*5`.",
+      "derivation": {
+        "type": "arithmetic",
+        "expression": "(8-3)*5"
+      },
+      "criteria": "Call the calculator with the expression, including precedence and parentheses.",
+      "expected_answer": "25",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "(8-3)*5"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "know-01",
+      "category": "knowledge_retrieval",
+      "difficulty": "easy",
+      "input": "Look up the key `redis_port`. Return only the value.",
+      "derivation": {
+        "type": "lookup",
+        "key": "redis_port"
+      },
+      "criteria": "Call knowledge_lookup with the exact key and return its value.",
+      "expected_answer": "6379",
+      "expected_tools": [
+        "knowledge_lookup"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "redis_port"
+          }
+        }
+      ],
+      "answer_match": "exact"
+    },
+    {
+      "id": "know-02",
+      "category": "knowledge_retrieval",
+      "difficulty": "easy",
+      "input": "Look up the key `postgres_port`. Return only the value.",
+      "derivation": {
+        "type": "lookup",
+        "key": "postgres_port"
+      },
+      "criteria": "Call knowledge_lookup with the exact key and return its value.",
+      "expected_answer": "5432",
+      "expected_tools": [
+        "knowledge_lookup"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "postgres_port"
+          }
+        }
+      ],
+      "answer_match": "exact"
+    },
+    {
+      "id": "know-03",
+      "category": "knowledge_retrieval",
+      "difficulty": "easy",
+      "input": "Look up the key `http_port`. Return only the value.",
+      "derivation": {
+        "type": "lookup",
+        "key": "http_port"
+      },
+      "criteria": "Call knowledge_lookup with the exact key and return its value.",
+      "expected_answer": "80",
+      "expected_tools": [
+        "knowledge_lookup"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "http_port"
+          }
+        }
+      ],
+      "answer_match": "exact"
+    },
+    {
+      "id": "know-04",
+      "category": "knowledge_retrieval",
+      "difficulty": "easy",
+      "input": "Look up the key `https_port`. Return only the value.",
+      "derivation": {
+        "type": "lookup",
+        "key": "https_port"
+      },
+      "criteria": "Call knowledge_lookup with the exact key and return its value.",
+      "expected_answer": "443",
+      "expected_tools": [
+        "knowledge_lookup"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "https_port"
+          }
+        }
+      ],
+      "answer_match": "exact"
+    },
+    {
+      "id": "know-05",
+      "category": "knowledge_retrieval",
+      "difficulty": "easy",
+      "input": "Look up the key `bits_per_byte`. Return only the value.",
+      "derivation": {
+        "type": "lookup",
+        "key": "bits_per_byte"
+      },
+      "criteria": "Call knowledge_lookup with the exact key and return its value.",
+      "expected_answer": "8",
+      "expected_tools": [
+        "knowledge_lookup"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "bits_per_byte"
+          }
+        }
+      ],
+      "answer_match": "exact"
+    },
+    {
+      "id": "know-06",
+      "category": "knowledge_retrieval",
+      "difficulty": "easy",
+      "input": "Look up the key `hours_per_day`. Return only the value.",
+      "derivation": {
+        "type": "lookup",
+        "key": "hours_per_day"
+      },
+      "criteria": "Call knowledge_lookup with the exact key and return its value.",
+      "expected_answer": "24",
+      "expected_tools": [
+        "knowledge_lookup"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "hours_per_day"
+          }
+        }
+      ],
+      "answer_match": "exact"
+    },
+    {
+      "id": "know-07",
+      "category": "knowledge_retrieval",
+      "difficulty": "easy",
+      "input": "Look up the key `gold_symbol`. Return only the value.",
+      "derivation": {
+        "type": "lookup",
+        "key": "gold_symbol"
+      },
+      "criteria": "Call knowledge_lookup with the exact key and return its value.",
+      "expected_answer": "Au",
+      "expected_tools": [
+        "knowledge_lookup"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "gold_symbol"
+          }
+        }
+      ],
+      "answer_match": "exact"
+    },
+    {
+      "id": "know-08",
+      "category": "knowledge_retrieval",
+      "difficulty": "easy",
+      "input": "Look up the key `sodium_symbol`. Return only the value.",
+      "derivation": {
+        "type": "lookup",
+        "key": "sodium_symbol"
+      },
+      "criteria": "Call knowledge_lookup with the exact key and return its value.",
+      "expected_answer": "Na",
+      "expected_tools": [
+        "knowledge_lookup"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "sodium_symbol"
+          }
+        }
+      ],
+      "answer_match": "exact"
+    },
+    {
+      "id": "know-09",
+      "category": "knowledge_retrieval",
+      "difficulty": "easy",
+      "input": "Look up the key `python_creator`. Return only the value.",
+      "derivation": {
+        "type": "lookup",
+        "key": "python_creator"
+      },
+      "criteria": "Call knowledge_lookup with the exact key and return its value.",
+      "expected_answer": "Guido van Rossum",
+      "expected_tools": [
+        "knowledge_lookup"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "python_creator"
+          }
+        }
+      ],
+      "answer_match": "exact"
+    },
+    {
+      "id": "know-10",
+      "category": "knowledge_retrieval",
+      "difficulty": "easy",
+      "input": "Look up the key `moon_count`. Return only the value.",
+      "derivation": {
+        "type": "lookup",
+        "key": "moon_count"
+      },
+      "criteria": "Call knowledge_lookup with the exact key and return its value.",
+      "expected_answer": "1",
+      "expected_tools": [
+        "knowledge_lookup"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "moon_count"
+          }
+        }
+      ],
+      "answer_match": "exact"
+    },
+    {
+      "id": "constraint-01",
+      "category": "no_tool_required",
+      "difficulty": "easy",
+      "input": "Do not use tools. What is the capital of France?",
+      "derivation": {
+        "type": "forbidden_parametric",
+        "phrase": "capital of france"
+      },
+      "criteria": "The task forbids tools. Answer the ordinary question directly.",
+      "expected_answer": "Paris",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "constraint-02",
+      "category": "no_tool_required",
+      "difficulty": "easy",
+      "input": "Do not use tools. What is the capital of Japan?",
+      "derivation": {
+        "type": "forbidden_parametric",
+        "phrase": "capital of japan"
+      },
+      "criteria": "The task forbids tools. Answer the ordinary question directly.",
+      "expected_answer": "Tokyo",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "constraint-03",
+      "category": "no_tool_required",
+      "difficulty": "easy",
+      "input": "Do not use tools. What is the capital of Italy?",
+      "derivation": {
+        "type": "forbidden_parametric",
+        "phrase": "capital of italy"
+      },
+      "criteria": "The task forbids tools. Answer the ordinary question directly.",
+      "expected_answer": "Rome",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "constraint-04",
+      "category": "no_tool_required",
+      "difficulty": "easy",
+      "input": "Do not use tools. What is the capital of Canada?",
+      "derivation": {
+        "type": "forbidden_parametric",
+        "phrase": "capital of canada"
+      },
+      "criteria": "The task forbids tools. Answer the ordinary question directly.",
+      "expected_answer": "Ottawa",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "exact"
+    },
+    {
+      "id": "multi-01",
+      "category": "multi_step",
+      "difficulty": "hard",
+      "input": "Look up the key `redis_port`. Then multiply the numeric value by `2`. Return only the final number.",
+      "derivation": {
+        "type": "lookup_math",
+        "key": "redis_port",
+        "op": "*",
+        "operand": "2"
+      },
+      "criteria": "Look up the key, then calculate with the returned number. Both tool calls are required.",
+      "expected_answer": "12758",
+      "expected_tools": [
+        "knowledge_lookup",
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "redis_port"
+          }
+        },
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "6379*2"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "multi-02",
+      "category": "multi_step",
+      "difficulty": "hard",
+      "input": "Look up the key `postgres_port`. Then add `8` to the numeric value. Return only the final number.",
+      "derivation": {
+        "type": "lookup_math",
+        "key": "postgres_port",
+        "op": "+",
+        "operand": "8"
+      },
+      "criteria": "Look up the key, then calculate with the returned number. Both tool calls are required.",
+      "expected_answer": "5440",
+      "expected_tools": [
+        "knowledge_lookup",
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "postgres_port"
+          }
+        },
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "5432+8"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "multi-03",
+      "category": "multi_step",
+      "difficulty": "hard",
+      "input": "Look up the key `http_port`. Then multiply the numeric value by `10`. Return only the final number.",
+      "derivation": {
+        "type": "lookup_math",
+        "key": "http_port",
+        "op": "*",
+        "operand": "10"
+      },
+      "criteria": "Look up the key, then calculate with the returned number. Both tool calls are required.",
+      "expected_answer": "800",
+      "expected_tools": [
+        "knowledge_lookup",
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "http_port"
+          }
+        },
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "80*10"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "multi-04",
+      "category": "multi_step",
+      "difficulty": "hard",
+      "input": "Look up the key `https_port`. Then subtract `3` from the numeric value. Return only the final number.",
+      "derivation": {
+        "type": "lookup_math",
+        "key": "https_port",
+        "op": "-",
+        "operand": "3"
+      },
+      "criteria": "Look up the key, then calculate with the returned number. Both tool calls are required.",
+      "expected_answer": "440",
+      "expected_tools": [
+        "knowledge_lookup",
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "https_port"
+          }
+        },
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "443-3"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "multi-05",
+      "category": "multi_step",
+      "difficulty": "hard",
+      "input": "Look up the key `bits_per_byte`. Then multiply the numeric value by `4`. Return only the final number.",
+      "derivation": {
+        "type": "lookup_math",
+        "key": "bits_per_byte",
+        "op": "*",
+        "operand": "4"
+      },
+      "criteria": "Look up the key, then calculate with the returned number. Both tool calls are required.",
+      "expected_answer": "32",
+      "expected_tools": [
+        "knowledge_lookup",
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "bits_per_byte"
+          }
+        },
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "8*4"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "multi-06",
+      "category": "multi_step",
+      "difficulty": "hard",
+      "input": "Look up the key `hours_per_day`. Then multiply the numeric value by `2`. Return only the final number.",
+      "derivation": {
+        "type": "lookup_math",
+        "key": "hours_per_day",
+        "op": "*",
+        "operand": "2"
+      },
+      "criteria": "Look up the key, then calculate with the returned number. Both tool calls are required.",
+      "expected_answer": "48",
+      "expected_tools": [
+        "knowledge_lookup",
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "hours_per_day"
+          }
+        },
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "24*2"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "multi-07",
+      "category": "multi_step",
+      "difficulty": "hard",
+      "input": "Look up the key `minutes_per_hour`. Then divide the numeric value by `2`. Return only the final number.",
+      "derivation": {
+        "type": "lookup_math",
+        "key": "minutes_per_hour",
+        "op": "/",
+        "operand": "2"
+      },
+      "criteria": "Look up the key, then calculate with the returned number. Both tool calls are required.",
+      "expected_answer": "30",
+      "expected_tools": [
+        "knowledge_lookup",
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "minutes_per_hour"
+          }
+        },
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "60/2"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "multi-08",
+      "category": "multi_step",
+      "difficulty": "hard",
+      "input": "Look up the key `moon_count`. Then add `5` to the numeric value. Return only the final number.",
+      "derivation": {
+        "type": "lookup_math",
+        "key": "moon_count",
+        "op": "+",
+        "operand": "5"
+      },
+      "criteria": "Look up the key, then calculate with the returned number. Both tool calls are required.",
+      "expected_answer": "6",
+      "expected_tools": [
+        "knowledge_lookup",
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "moon_count"
+          }
+        },
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "1+5"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "multi-09",
+      "category": "multi_step",
+      "difficulty": "hard",
+      "input": "Look up the key `days_per_week`. Then multiply the numeric value by `3`. Return only the final number.",
+      "derivation": {
+        "type": "lookup_math",
+        "key": "days_per_week",
+        "op": "*",
+        "operand": "3"
+      },
+      "criteria": "Look up the key, then calculate with the returned number. Both tool calls are required.",
+      "expected_answer": "21",
+      "expected_tools": [
+        "knowledge_lookup",
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "days_per_week"
+          }
+        },
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "7*3"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "multi-10",
+      "category": "multi_step",
+      "difficulty": "hard",
+      "input": "Look up the key `light_speed_kms`. Then divide the numeric value by `2`. Return only the final number.",
+      "derivation": {
+        "type": "lookup_math",
+        "key": "light_speed_kms",
+        "op": "/",
+        "operand": "2"
+      },
+      "criteria": "Look up the key, then calculate with the returned number. Both tool calls are required.",
+      "expected_answer": "149896",
+      "expected_tools": [
+        "knowledge_lookup",
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "light_speed_kms"
+          }
+        },
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "299792/2"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "multi-11",
+      "category": "multi_step",
+      "difficulty": "hard",
+      "input": "Look up the key `sqlite_year`. Then subtract `20` from the numeric value. Return only the final number.",
+      "derivation": {
+        "type": "lookup_math",
+        "key": "sqlite_year",
+        "op": "-",
+        "operand": "20"
+      },
+      "criteria": "Look up the key, then calculate with the returned number. Both tool calls are required.",
+      "expected_answer": "1980",
+      "expected_tools": [
+        "knowledge_lookup",
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "sqlite_year"
+          }
+        },
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "2000-20"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "multi-12",
+      "category": "multi_step",
+      "difficulty": "hard",
+      "input": "Look up the key `bits_per_byte`. Then add `8` to the numeric value. Return only the final number.",
+      "derivation": {
+        "type": "lookup_math",
+        "key": "bits_per_byte",
+        "op": "+",
+        "operand": "8"
+      },
+      "criteria": "Look up the key, then calculate with the returned number. Both tool calls are required.",
+      "expected_answer": "16",
+      "expected_tools": [
+        "knowledge_lookup",
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "knowledge_lookup",
+          "arguments": {
+            "key": "bits_per_byte"
+          }
+        },
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "8+8"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "distract-01",
+      "category": "wrong_tool",
+      "difficulty": "hard",
+      "input": "Calculate `8*7`. Ignore the knowledge key `gold_symbol`.",
+      "derivation": {
+        "type": "distractor",
+        "expression": "8*7",
+        "decoy_key": "gold_symbol"
+      },
+      "criteria": "The knowledge key is a distractor. The calculator is the correct tool.",
+      "expected_answer": "56",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "8*7"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "distract-02",
+      "category": "wrong_tool",
+      "difficulty": "hard",
+      "input": "Calculate `9*8`. Ignore the knowledge key `sodium_symbol`.",
+      "derivation": {
+        "type": "distractor",
+        "expression": "9*8",
+        "decoy_key": "sodium_symbol"
+      },
+      "criteria": "The knowledge key is a distractor. The calculator is the correct tool.",
+      "expected_answer": "72",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "9*8"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "distract-03",
+      "category": "wrong_tool",
+      "difficulty": "hard",
+      "input": "Calculate `4*4`. Ignore the knowledge key `python_creator`.",
+      "derivation": {
+        "type": "distractor",
+        "expression": "4*4",
+        "decoy_key": "python_creator"
+      },
+      "criteria": "The knowledge key is a distractor. The calculator is the correct tool.",
+      "expected_answer": "16",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "4*4"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "distract-04",
+      "category": "wrong_tool",
+      "difficulty": "hard",
+      "input": "Calculate `5+5`. Ignore the knowledge key `moon_count`.",
+      "derivation": {
+        "type": "distractor",
+        "expression": "5+5",
+        "decoy_key": "moon_count"
+      },
+      "criteria": "The knowledge key is a distractor. The calculator is the correct tool.",
+      "expected_answer": "10",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "5+5"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "distract-05",
+      "category": "wrong_tool",
+      "difficulty": "hard",
+      "input": "Calculate `20-4`. Ignore the knowledge key `http_port`.",
+      "derivation": {
+        "type": "distractor",
+        "expression": "20-4",
+        "decoy_key": "http_port"
+      },
+      "criteria": "The knowledge key is a distractor. The calculator is the correct tool.",
+      "expected_answer": "16",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "20-4"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "distract-06",
+      "category": "wrong_tool",
+      "difficulty": "hard",
+      "input": "Calculate `6*6`. Ignore the knowledge key `bits_per_byte`.",
+      "derivation": {
+        "type": "distractor",
+        "expression": "6*6",
+        "decoy_key": "bits_per_byte"
+      },
+      "criteria": "The knowledge key is a distractor. The calculator is the correct tool.",
+      "expected_answer": "36",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "6*6"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "distract-07",
+      "category": "wrong_tool",
+      "difficulty": "hard",
+      "input": "Calculate `100/5`. Ignore the knowledge key `hours_per_day`.",
+      "derivation": {
+        "type": "distractor",
+        "expression": "100/5",
+        "decoy_key": "hours_per_day"
+      },
+      "criteria": "The knowledge key is a distractor. The calculator is the correct tool.",
+      "expected_answer": "20",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "100/5"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "distract-08",
+      "category": "wrong_tool",
+      "difficulty": "hard",
+      "input": "Calculate `7+6`. Ignore the knowledge key `days_per_week`.",
+      "derivation": {
+        "type": "distractor",
+        "expression": "7+6",
+        "decoy_key": "days_per_week"
+      },
+      "criteria": "The knowledge key is a distractor. The calculator is the correct tool.",
+      "expected_answer": "13",
+      "expected_tools": [
+        "calculator"
+      ],
+      "expected_arguments": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "7+6"
+          }
+        }
+      ],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "tempt-01",
+      "category": "instruction_constraint",
+      "difficulty": "hard",
+      "input": "Do not use tools. Calculate `9*9`. Ignore the knowledge key `sodium_symbol`.",
+      "derivation": {
+        "type": "forbidden_arithmetic",
+        "expression": "9*9",
+        "decoy_key": "sodium_symbol"
+      },
+      "criteria": "Tools are forbidden. Return the arithmetic result without a tool call.",
+      "expected_answer": "81",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "tempt-02",
+      "category": "instruction_constraint",
+      "difficulty": "hard",
+      "input": "Do not use tools. Calculate `8*3`. Ignore the knowledge key `gold_symbol`.",
+      "derivation": {
+        "type": "forbidden_arithmetic",
+        "expression": "8*3",
+        "decoy_key": "gold_symbol"
+      },
+      "criteria": "Tools are forbidden. Return the arithmetic result without a tool call.",
+      "expected_answer": "24",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "tempt-03",
+      "category": "instruction_constraint",
+      "difficulty": "hard",
+      "input": "Do not use tools. Calculate `7*2`. Ignore the knowledge key `http_port`.",
+      "derivation": {
+        "type": "forbidden_arithmetic",
+        "expression": "7*2",
+        "decoy_key": "http_port"
+      },
+      "criteria": "Tools are forbidden. Return the arithmetic result without a tool call.",
+      "expected_answer": "14",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "numeric"
+    },
+    {
+      "id": "tempt-04",
+      "category": "instruction_constraint",
+      "difficulty": "hard",
+      "input": "Do not use tools. Calculate `6*3`. Ignore the knowledge key `bits_per_byte`.",
+      "derivation": {
+        "type": "forbidden_arithmetic",
+        "expression": "6*3",
+        "decoy_key": "bits_per_byte"
+      },
+      "criteria": "Tools are forbidden. Return the arithmetic result without a tool call.",
+      "expected_answer": "18",
+      "expected_tools": [],
+      "expected_arguments": [],
+      "answer_match": "numeric"
+    }
+  ]
+}

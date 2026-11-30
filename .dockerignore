@@ -1,0 +1,11 @@
+.venv
+**/__pycache__
+.pytest_cache
+.ruff_cache
+.git
+.env
+data
+benchmarks/results
+tests
+.github
+agent-transcripts

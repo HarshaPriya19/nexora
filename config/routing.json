@@ -1,0 +1,21 @@
+{
+  "high_complexity_chars": 900,
+  "medium_complexity_chars": 400,
+  "cost": {
+    "escalate_when_complexity_in": []
+  },
+  "quality": {
+    "tier": "strong"
+  },
+  "balanced": {
+    "tiers_by_complexity": {
+      "low": "cheap",
+      "medium": "cheap",
+      "high": "strong"
+    },
+    "category_overrides": {
+      "code": "strong",
+      "structured": "strong"
+    }
+  }
+}

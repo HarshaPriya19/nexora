@@ -1,0 +1,76 @@
+{
+  "models": [
+    {
+      "id": "llama-3.1-8b-instant",
+      "provider": "groq",
+      "tier": "cheap",
+      "priority": 10,
+      "context_window": 128000,
+      "supports_tools": true,
+      "enabled": true
+    },
+    {
+      "id": "gemini-2.0-flash",
+      "provider": "gemini",
+      "tier": "cheap",
+      "priority": 20,
+      "context_window": 1048576,
+      "supports_tools": true,
+      "enabled": true
+    },
+    {
+      "id": "llama3.2",
+      "provider": "ollama",
+      "tier": "cheap",
+      "priority": 30,
+      "context_window": 8192,
+      "supports_tools": true,
+      "enabled": true
+    },
+    {
+      "id": "mock-small",
+      "provider": "mock",
+      "tier": "cheap",
+      "priority": 100,
+      "context_window": 8192,
+      "supports_tools": true,
+      "enabled": true
+    },
+    {
+      "id": "llama-3.3-70b-versatile",
+      "provider": "groq",
+      "tier": "strong",
+      "priority": 10,
+      "context_window": 128000,
+      "supports_tools": true,
+      "enabled": true
+    },
+    {
+      "id": "gemini-2.5-pro",
+      "provider": "gemini",
+      "tier": "strong",
+      "priority": 20,
+      "context_window": 1048576,
+      "supports_tools": true,
+      "enabled": true
+    },
+    {
+      "id": "mock-large",
+      "provider": "mock",
+      "tier": "strong",
+      "priority": 100,
+      "context_window": 32768,
+      "supports_tools": true,
+      "enabled": true
+    }
+  ],
+  "fallbacks": {
+    "llama-3.1-8b-instant": ["gemini-2.0-flash", "llama3.2", "mock-small"],
+    "gemini-2.0-flash": ["llama3.2", "mock-small"],
+    "llama3.2": ["mock-small"],
+    "mock-small": ["mock-large"],
+    "llama-3.3-70b-versatile": ["gemini-2.5-pro", "mock-large"],
+    "gemini-2.5-pro": ["mock-large"],
+    "mock-large": ["mock-small"]
+  }
+}

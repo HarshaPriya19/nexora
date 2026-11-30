@@ -1,0 +1,16 @@
+{
+  "redis_port": "6379",
+  "postgres_port": "5432",
+  "http_port": "80",
+  "https_port": "443",
+  "bits_per_byte": "8",
+  "hours_per_day": "24",
+  "days_per_week": "7",
+  "minutes_per_hour": "60",
+  "gold_symbol": "Au",
+  "sodium_symbol": "Na",
+  "python_creator": "Guido van Rossum",
+  "light_speed_kms": "299792",
+  "moon_count": "1",
+  "sqlite_year": "2000"
+}
