@@ -77,6 +77,8 @@ python -m pip install -e ".[dev]"
 copy .env.example .env
 ```
 
+On macOS or Linux, use `cp .env.example .env` instead of `copy`, and run the same `python` commands in bash.
+
 `pip install -e ".[dev]"` installs FastAPI, SQLAlchemy with its asyncio extra (`greenlet`), Alembic, Redis, pytest, and Ruff. No API key is required.
 
 ## Environment
